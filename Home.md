@@ -105,7 +105,3 @@ Contribuições são bem-vindas! Sinta-se à vontade para criar um _pull request
 3. Faça suas alterações e **_commit_** (`git commit -am 'Adiciona nova funcionalidade'`).
 4. Envie sua _branch_ para o repositório remoto (`git push origin feature/nova-funcionalidade`).
 5. Abra um **_Pull Request_**.
-
-## Licença
-
-Este projeto está sob a [Licença MIT](https://chatgpt.com/c/LICENSE).
