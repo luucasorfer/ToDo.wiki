@@ -1,16 +1,11 @@
+## Sobre
 Este é um aplicativo de lista de tarefas simples desenvolvido com React Native e Expo.
 
-O objetivo do projeto é criar uma interface que exiba cartões de tarefas, permitindo que o usuário adicione, visualize e gerencie as tarefas em uma lista interativa.
-
-O projeto usa vários recursos do React Native, como componentes, estados e props. O estilo é feito com módulos CSS.
-
-## Sobre
-
-O To-Do List permite ao usuário adicionar tarefas, marcar como concluídas e visualizar o total de tarefas pendentes. Ele utiliza componentes React Native modulares para facilitar a manutenção e o desenvolvimento do código.
+O objetivo do projeto é criar uma interface que exiba cartões de tarefas, permitindo que o usuário adicione, visualize e gerencie as tarefas em uma lista interativa, sendo assim, o usuário poderá adicionar tarefas, marcar como concluídas e visualizar o total de tarefas pendentes e concluídas. O projeto utiliza componentes React Native modulares para facilitar a manutenção e o desenvolvimento do código, estados e props. O estilo é feito com módulos CSS.
 
 Este projeto foi criado como parte de um aprendizado prático de React Native, utilizando a componentização como principal técnica de organização.
 
-![To-do List](ToDO_List.png)
+![To-do List](https://github.com/luucasorfer/ToDo/blob/master/ToDO_List.png)
 
 ## Tecnologias Usadas
 
