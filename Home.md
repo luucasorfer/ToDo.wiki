@@ -1,3 +1,13 @@
+> ## Sumário
+> 
+> - [Sobre](#sobre)
+> - [Tecnologias Usadas](#tecnologias-usadas)
+> - [Instalação](#instalação)
+> - [Estrutura do Projeto](#estrutura-do-projeto)
+> - [Como Contribuir](#como-contribuir)
+> - [Licença](#licença)
+> 
+
 ## Sobre
 Este é um aplicativo de lista de tarefas simples desenvolvido com React Native e Expo.
 
