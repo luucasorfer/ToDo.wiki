@@ -4,15 +4,6 @@ O objetivo do projeto é criar uma interface que exiba cartões de tarefas, perm
 
 O projeto usa vários recursos do React Native, como componentes, estados e props. O estilo é feito com módulos CSS.
 
-## Sumário
-
-- [Sobre](#sobre)
-- [Tecnologias Usadas](#tecnologias-usadas)
-- [Instalação](#instalação)
-- [Estrutura do Projeto](#estrutura-do-projeto)
-- [Como Contribuir](#como-contribuir)
-- [Licença](#licença)
-
 ## Sobre
 
 O To-Do List permite ao usuário adicionar tarefas, marcar como concluídas e visualizar o total de tarefas pendentes. Ele utiliza componentes React Native modulares para facilitar a manutenção e o desenvolvimento do código.
